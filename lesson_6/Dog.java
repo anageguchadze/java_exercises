@@ -1,3 +1,3 @@
-public class Dog extends Animal{
+abstract public class Dog extends AnimalTest {
     String breed;
 }
